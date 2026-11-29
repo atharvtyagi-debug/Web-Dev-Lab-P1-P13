@@ -4,29 +4,25 @@ This repository contains my Web Development Lab work covering terminal commands,
 
 ## Project folders
 
-Each project has its own folder. Open the folder to view the available project file or screenshot.
-
-- [P1 – Project Folder and Terminal Navigation](P1/)
-- [P2 – Portfolio Repository with an Initial Commit](P2/)
-- [P3 – Feature-Branch Git Workflow](P3/)
-- [P4 – GitHub README and Version Tags](P4/)
-- [P5 – Semantic Bio Page](P5/)
-- [P6 – Portfolio Page Structure](P6/)
-- [P7 – Design Tokens and Typography](P7/)
-- [P8 – Sticky Navbar and Card Overlay](P8/)
-- [P9 – Responsive Navbar and Card Grid](P9/)
+- [P01 – Project Folder and Terminal Navigation](P01/)
+- [P02 – Portfolio Repository with an Initial Commit](P02/)
+- [P03 – Feature-Branch Git Workflow](P03/)
+- [P04 – GitHub README and Version Tags](P04/)
+- [P05 – Semantic Bio Page](P05/)
+- [P06 – Portfolio Page Structure](P06/)
+- [P07 – Design Tokens and Typography](P07/)
+- [P08 – Sticky Navbar and Card Overlay](P08/)
+- [P09 – Responsive Navbar and Card Grid](P09/)
 - [P10 – Flexbox Portfolio Header and Footer](P10/)
 - [P11 – Three-Column Newspaper Grid](P11/)
 - [P12 – Portfolio Projects Grid](P12/)
 - [P13 – Flexbox vs Grid Layout](P13/)
 
 ## Technologies Used
-
 - HTML
 - CSS
 - Git
 - GitHub
 
 ## Author
-
 Atharv Tyagi
