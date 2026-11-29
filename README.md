@@ -1,28 +1,24 @@
 # Web Development Lab (P1–P13)
 
-This repository contains my Web Development Lab projects, covering terminal commands, Git, GitHub, HTML, CSS, and related web development concepts.
+This repository contains my Web Development Lab work covering terminal commands, Git, GitHub, HTML, CSS, Flexbox, and Grid.
 
-## Module 1: Terminal, Git & GitHub (P1–P4)
+## Project folders
 
-- P1: Project Folder and Terminal Navigation
-- P2: Portfolio Repository with an Initial Commit
-- P3: Feature-Branch Git Workflow
-- P4: GitHub README and Version Tags
+Each project has its own folder. Open the folder to view the available project file or screenshot.
 
-## Module 2: HTML & CSS Foundations (P5–P9)
-
-- P5: HTML Document Structure
-- P6: Text, Links, and Images
-- P7: Lists and Tables
-- P8: Forms and Input Elements
-- P9: CSS Styling and Selectors
-
-## Module 3: Web Development Projects (P10–P13)
-
-- P10: Project 10
-- P11: Project 11
-- P12: Project 12
-- P13: Project 13
+- [P1 – Project Folder and Terminal Navigation](P1/)
+- [P2 – Portfolio Repository with an Initial Commit](P2/)
+- [P3 – Feature-Branch Git Workflow](P3/)
+- [P4 – GitHub README and Version Tags](P4/)
+- [P5 – Semantic Bio Page](P5/)
+- [P6 – Portfolio Page Structure](P6/)
+- [P7 – Design Tokens and Typography](P7/)
+- [P8 – Sticky Navbar and Card Overlay](P8/)
+- [P9 – Responsive Navbar and Card Grid](P9/)
+- [P10 – Flexbox Portfolio Header and Footer](P10/)
+- [P11 – Three-Column Newspaper Grid](P11/)
+- [P12 – Portfolio Projects Grid](P12/)
+- [P13 – Flexbox vs Grid Layout](P13/)
 
 ## Technologies Used
 
